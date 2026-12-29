@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - GIF Aura</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background-color: #fff;
+            padding: 40px 50px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        h1 {
+            color: #111;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: #222;
+            margin-top: 30px;
+            border-bottom: 1px solid #eaeaea;
+            padding-bottom: 8px;
+            font-size: 1.2em;
+        }
+        p, ul {
+            color: #555;
+            margin-bottom: 14px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .last-updated {
+            text-align: center;
+            color: #888;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 24px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>GIF Aura - Privacy Policy</h1>
+        <p class="last-updated">Last Updated: October 2026</p>
+
+        <p>Your privacy is critically important to us. This Privacy Policy explains how <strong>GIF Aura</strong> handles your data and protects your privacy.</p>
+
+        <h2>1. 100% Local Media Processing</h2>
+        <p>All GIF creation, editing, video transcoding, and local database operations are executed strictly on your local device. We do not operate any external cloud storage or remote processing servers. Your photos, videos, and creative works never leave your device.</p>
+
+        <h2>2. Data Collection & Network Communications</h2>
+        <p>We do not collect, store, or share any personal identity data, media assets, or usage logs.</p>
+        <ul>
+            <li><strong>No Cloud Servers:</strong> The application does not transmit your personal files or media to any external servers.</li>
+            <li><strong>In-App Purchases & Payments:</strong> All payment transactions (such as GIF Aura Pro) and purchase restorations are handled directly and securely by the official application store platform on your device (via Apple's official In-App Purchase system on iOS, or the respective official app store on other platforms). We never collect, process, or store your credit card numbers, billing information, or platform account credentials.</li>
+            <li><strong>No Third-Party Tracking:</strong> We do not integrate any third-party analytics, behavioral tracking, or advertising SDKs.</li>
+        </ul>
+
+        <h2>3. Device Permission Usage</h2>
+        <p>We only request device permissions strictly necessary to provide core creative features:</p>
+        <ul>
+            <li><strong>Photo Library & Storage Access:</strong> Required to let you select photos/videos for editing and save generated GIFs or Live Photos back to your device album.</li>
+            <li><strong>Camera & Microphone (Optional):</strong> Requested only if you choose to capture live photos, record video footage, or create selfie expression works directly within the camera or media picker.</li>
+        </ul>
+        <p>All media captured or accessed via these permissions remains strictly on your local device.</p>
+
+        <h2>4. Face Data and Portrait Segmentation Policy</h2>
+        <p>GIF Aura respects user privacy and strictly adheres to industry data protection standards and platform privacy requirements regarding camera and visual processing data:</p>
+        <ul>
+            <li><strong>No Face Data or Biometric Collection:</strong> GIF Aura does NOT collect, extract, capture, store, or share any face data, facial recognition data, facial biometric templates, or facial feature mesh points across any platform. The application is designed solely for creative media editing and animation, never for identity verification or facial recognition.</li>
+            <li><strong>On-Device Architecture & Frameworks:</strong> In features such as "Selfie Emoji", the application utilizes system-native frameworks and on-device processing strictly locally on your device (using Apple's native Vision framework (<code>VNGeneratePersonSegmentationRequest</code>) and AVFoundation on iOS devices, and embedded on-device machine learning models such as LiteRT / TensorFlow Lite via local CPU/XNNPACK acceleration on other supported platforms). This process solely generates a binary silhouette mask separating the human subject from the background to power the optional "Remove BG" effect. It does NOT detect facial landmarks, analyze facial geometry, or use TrueDepth camera APIs (such as ARFaceAnchor), nor are any camera feeds or inference results ever transmitted off the device.</li>
+            <li><strong>Ephemeral In-Memory Processing & Zero Retention:</strong> Across all platforms, all image frame analysis and silhouette masking take place strictly in real-time within volatile device memory (RAM). No face data or segmentation masks are ever written to persistent disk storage, databases, or remote servers. All temporary frame buffers are immediately discarded after each frame is rendered or when the camera session ends. The retention period for face/segmentation data is zero (0 seconds).</li>
+            <li><strong>No Third-Party Sharing or Cloud Transmission:</strong> No camera video frames, face data, or processed silhouettes are ever transmitted, shared with, sold to, or disclosed to any third-party services, advertising networks, analytics SDKs, or cloud servers. The entire segmentation pipeline operates 100% offline.</li>
+            <li><strong>User Control:</strong> Completed GIFs, videos, or stickers created using the Selfie Emoji feature are stored exclusively on your local device storage or Photo Library only upon your explicit action.</li>
+        </ul>
+
+        <h2>5. Children's Privacy</h2>
+        <p>Our application does not knowingly collect or solicit any personal information from children under the age of 13. Since all operations are processed locally, no personal data is gathered from any user.</p>
+
+        <h2>6. Changes to This Privacy Policy</h2>
+        <p>We may update our Privacy Policy periodically. Any updates will be published on this page and reflected within the app's version release notes.</p>
+
+        <h2>7. Contact Us</h2>
+        <p>If you have any questions, suggestions, or concerns regarding this Privacy Policy, please contact our support team at: <a href="mailto:326871884@qq.com">326871884@qq.com</a>.</p>
+    </div>
+</body>
+</html>
+
